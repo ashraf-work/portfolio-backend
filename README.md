@@ -1,8 +1,8 @@
-# Portfolio Backend API — Sahil Khandekar
+# Portfolio Backend API — Ashraf Saleem
 
-A robust **RESTful API** backend for Sahil Khandekar's portfolio website and admin panel. This API handles all data operations including user authentication, project management, blog posts, achievements, and experience tracking.
+A robust **RESTful API** backend for Ashraf Saleem portfolio website and admin panel. This API handles all data operations including user authentication, project management, blog posts, achievements, and experience tracking.
 
-**Live API:** [api.sahilkhandekar.dev](https://api.sahilkhandekar.dev)
+**Live API:** [api.ashrafsaleem.online](https://api.ashrafsaleem.online)
 
 ## Overview
 
@@ -10,8 +10,8 @@ This backend API serves as the core data layer for the portfolio ecosystem, prov
 
 ## Related Projects
 
-- **Portfolio Website:** [sahilkhandekar.dev](https://sahilkhandekar.dev/) | [GitHub](https://github.com/KunalKhandekar/sahilkhandekar.dev)
-- **Admin Panel:** [admin.sahilkhandekar.dev](https://admin.sahilkhandekar.dev/) | [GitHub](https://github.com/KunalKhandekar/admin.sahilkhandekar.dev)
+- **Portfolio Website:** [ashrafsaleem.online](https://ashrafsaleem.online/) | [GitHub](https://github.com/ashraf-work/portfolio-backend)
+- **Admin Panel:** [admin.ashrafsaleem.online](https://admin.ashrafsaleem.online/) | [GitHub](https://github.com/ashraf-work/portfolio-admin-panel)
 
 ## Tech Stack
 
@@ -37,12 +37,12 @@ This backend API serves as the core data layer for the portfolio ecosystem, prov
 
 ## Deployment
 
-The API is deployed on **Vercel** with a custom domain `api.sahilkhandekar.dev`.
+The API is deployed on **Vercel** with a custom domain `api.ashrafsaleem.online`.
 
 
 <div align="center">
 
-Made with ❤️ and clean code by **Sahil Khandekar**
+Made with ❤️ and clean code by **Ashraf Saleem**
 
 *"Code. Create. Inspire."*
 

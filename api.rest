@@ -11,8 +11,8 @@ POST {{baseUrl}}/api/auth/login
 Content-Type: application/json
 
 {
-    "email": "kunalkhandekar.dev@gmail.com",
-    "password": "pass@123345"
+    "email": "ashraf@example.com",
+    "password": "pass@1235"
 }
 
 ### Logout
@@ -27,7 +27,7 @@ Content-Type: application/json
 
 {
     "profilePic": "ssfsfdf",
-    "name": "Sahil",
+    "name": "Ashraf Saleem",
     "role": "sdss",
     "miniDescription": "vdvv",
     "description": "Ddd",
