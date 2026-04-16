@@ -24,7 +24,7 @@ export const loginController = async (req, res) => {
       httpOnly: true,
       signed: true,
       maxAge: 7 * 24 * 60 * 60 * 1000, // 7 days
-      sameSite: "lax",
+      sameSite: "none",
     });
 
     return ApiResponse.success(res, {
