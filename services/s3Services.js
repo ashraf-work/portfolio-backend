@@ -10,15 +10,13 @@ const s3Client = new S3Client({
   credentials: {
     accessKeyId:
       process.env.AWS_ACCESS_KEY_ID_CUSTOM ||
-      process.env.AWS_ACCESS_KEY,
+      process.env.AWS_CLIENT_ACCESS_KEY,
     secretAccessKey:
       process.env.AWS_SECRET_ACCESS_KEY_CUSTOM ||
       process.env.AWS_SECRET_ACCESS_KEY,
   },
 });
 
-console.log(process.env.AWS_ACCESS_KEY)
-console.log(process.env.AWS_SECRET_ACCESS_KEY)
 
 const bucket = process.env.AWS_S3_BUCKET_CUSTOM || process.env.AWS_BUCKET_NAME;
 
